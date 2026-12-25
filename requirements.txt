@@ -1,0 +1,6 @@
+customtkinter
+matplotlib
+scipy
+scikit-learn
+pandas
+numpy

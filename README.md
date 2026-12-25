@@ -1,5 +1,3 @@
-# 2544001005_Mustafa_Ferhat_AKÇAY
-
 # Dinamik Fiyatlandırma & Müşteri Kaybı (Churn) Optimizasyon Terminali
 
 Lojistik regresyon tabanlı müşteri kaybı (`churn`) tahminini kısıtlı kâr maksimizasyonu, Pareto analizi ve duyarlılık ısı haritasıyla birleştiren Python masaüstü karar destek uygulaması.
@@ -43,4 +41,3 @@ Kurulum gerektirmeden çalıştırmak için GitHub **Releases** bölümündeki `
 ## Notlar ve Kısıtlar
 - Varsayılan akış tekrarlanabilirlik için sentetik veri üretir; gerçek kurum verilerine uyarlandığında doğrulama ve segment bazlı modelleme eklenmelidir.
 - Hazırlayan: Mustafa Ferhat Akçay — Manisa Celal Bayar Üniversitesi, Veri Bilimi ve Analitiği
-
