@@ -1,3 +1,4 @@
+streamlit
 customtkinter
 matplotlib
 scipy
